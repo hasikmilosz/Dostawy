@@ -1,0 +1,2 @@
+1.Komenda, która służy do pobrania w pythonie biblioteki mariadb i połączeniem się z bazą mariadb:
+py -m pip install mariadb

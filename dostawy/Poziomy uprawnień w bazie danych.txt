@@ -1,0 +1,18 @@
+Poziomy uprawnień w bazie danych
+1. Administrator (Admin)
+Administrator posiada pełny dostęp do wszystkich danych i struktur bazy. Może wykonywać wszelkie operacje na bazie, 
+takie jak tworzenie, modyfikowanie i usuwanie tabel, widoków, procedur oraz zarządzanie użytkownikami.
+
+2. Pracownik
+Pracownicy na tym poziomie mają szeroki dostęp do danych, ale nie mają pełnej kontroli nad strukturą bazy. 
+Mogą przeglądać, modyfikować i wprowadzać zmiany w danych, ale nie mogą zarządzać użytkownikami czy tabelami.
+
+3. Klient
+Klienci mają dostęp tylko do tych danych, które są związane z ich zamówieniami.
+ Mogą przeglądać status swoich zamówień, historię zakupów, 
+ale nie mają dostępu do żadnych innych tabel czy informacji.
+
+4. Inny
+„Inny” to poziom dla użytkowników z zewnątrz organizacji,
+ którzy mogą mieć dostęp tylko do bardzo ograniczonych danych,
+ np. ogólnych informacji o produktach
